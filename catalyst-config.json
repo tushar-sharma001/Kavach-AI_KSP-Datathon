@@ -1,0 +1,30 @@
+{
+  "project": {
+    "name": "KSP_Sentinel_AI",
+    "id": "ksp-sentinel-ai-catalyst"
+  },
+  "functions": [
+    {
+      "name": "appServer",
+      "type": "Express",
+      "entry": "server.ts",
+      "path": "/api/*"
+    }
+  ],
+  "client": {
+    "source": "dist",
+    "index": "index.html"
+  },
+  "datastore": {
+    "tables": [
+      "CaseMaster",
+      "ComplainantDetails",
+      "Accused",
+      "Victim",
+      "ActSectionAssociation",
+      "ArrestSurrender",
+      "Employee",
+      "Unit"
+    ]
+  }
+}

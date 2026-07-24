@@ -1,0 +1,11 @@
+{
+  "command": "npm start",
+  "build_path": "./",
+  "stack": "node22",
+  "memory": 512,
+  "env_variables": {},
+  "scripts": {
+    "preserve": "npm install",
+    "predeploy": "npm run build"
+  }
+}

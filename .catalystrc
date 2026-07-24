@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "55967000000013047",
+      "name": "KAVACH-AI",
+      "domain": {
+        "id": "50044298188",
+        "name": "kavach-ai-60079778475.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60079778475",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}

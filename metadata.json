@@ -1,0 +1,6 @@
+{
+  "name": "KAVACH AI - Karnataka State Police",
+  "description": "Karnataka AI Vigilance, Analytics, Crime Intelligence & Decision Support Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
